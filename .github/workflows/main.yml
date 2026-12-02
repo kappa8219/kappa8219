@@ -19,12 +19,3 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate list
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python .github/scripts/update_participated_projects.py
-
-      - name: Commit changes
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: Update participated projects list
