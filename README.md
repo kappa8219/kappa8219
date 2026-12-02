@@ -1,10 +1,3 @@
-**Tech stack:** **AWS, GCloud, Exoscale; Kubernetes; Flux CD; Kustomize; Helm; Terraform and OpenTofu; GitLab CI/CD; Docker, Podman; NGINX Ingress and Gateway; Fabric; Cilium; Kyverno; Debezium; Apache Kafka/MSK; RabbitMQ; OpenSearch; Prometheus, Grafana stack, Fluent Bit; Airflow; MLflow; Ollama, vLLM, LocalAI; Gitea, Forgejo; Twingate, Tailscale**
-
-## Open Source Contributions
-
-![My Contributions](./contributions.svg)
-
-## Starred projects released in the last year
 
 <!--START_SECTION:starred-projects-->
 _Showing the 30 most recently starred of 469 starred repositories whose latest release was published in the past 365 days (704 starred repositories checked). [Complete filtered list](./starred-projects.md)._
