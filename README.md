@@ -1,133 +1,130 @@
 
 <!--START_SECTION:starred-projects-->
-_Showing the 30 most recently starred of 475 starred repositories whose latest release was published in the past 365 days (710 starred repositories checked). [Complete filtered list](./starred-projects.md)._
+_Showing the 30 most recently starred of 476 starred repositories whose latest release was published in the past 365 days (711 starred repositories checked). [Complete filtered list](./starred-projects.md)._
 
 ```mermaid
 flowchart TB
   classDef hub fill:#ddf4ff,stroke:#54aeff,color:#0969da;
   classDef language fill:#f6f8fa,stroke:#d0d7de,color:#24292f;
   classDef project fill:#ffffff,stroke:#d0d7de,color:#24292f;
-  hub(("⭐ Showing 30 of 475 matching projects; 710 stars checked"))
+  hub(("⭐ Showing 30 of 476 matching projects; 711 stars checked"))
   class hub hub;
-  lang1["C · 1"]
+  lang1["C++ · 1"]
   class lang1 language;
   hub --> lang1
-  p1_1["JustVugg/colibri · 2026-12-06"]
+  p1_1["electron/electron · 2026-12-18"]
   lang1 --> p1_1
   class p1_1 project;
-  lang2["C++ · 1"]
+  lang2["Go · 8"]
   class lang2 language;
   hub --> lang2
-  p2_1["electron/electron · 2026-12-09"]
+  p2_1["runkids/skillshare · 2026-12-20"]
   lang2 --> p2_1
   class p2_1 project;
-  lang3["Go · 7"]
+  p2_2["andronaft/jvm-fit · 2026-11-20"]
+  lang2 --> p2_2
+  class p2_2 project;
+  p2_3["jkroepke/access-log-exporter · 2026-10-22"]
+  lang2 --> p2_3
+  class p2_3 project;
+  p2_4["NVIDIA/aicr · 2026-12-14"]
+  lang2 --> p2_4
+  class p2_4 project;
+  p2_5["juanfont/headscale · 2026-11-26"]
+  lang2 --> p2_5
+  class p2_5 project;
+  p2_6["kubernetes-sigs/cloud-provider-kind · 2026-10-02"]
+  lang2 --> p2_6
+  class p2_6 project;
+  p2_7["netbirdio/netbird · 2026-12-17"]
+  lang2 --> p2_7
+  class p2_7 project;
+  p2_8["tailscale/tailscale · 2026-12-16"]
+  lang2 --> p2_8
+  class p2_8 project;
+  lang3["HCL · 1"]
   class lang3 language;
   hub --> lang3
-  p3_1["andronaft/jvm-fit · 2026-11-20"]
+  p3_1["AndrewGuenther/fck-nat · 2026-02-03"]
   lang3 --> p3_1
   class p3_1 project;
-  p3_2["jkroepke/access-log-exporter · 2026-10-22"]
-  lang3 --> p3_2
-  class p3_2 project;
-  p3_3["NVIDIA/aicr · 2026-12-01"]
-  lang3 --> p3_3
-  class p3_3 project;
-  p3_4["juanfont/headscale · 2026-11-26"]
-  lang3 --> p3_4
-  class p3_4 project;
-  p3_5["kubernetes-sigs/cloud-provider-kind · 2026-10-02"]
-  lang3 --> p3_5
-  class p3_5 project;
-  p3_6["netbirdio/netbird · 2026-12-11"]
-  lang3 --> p3_6
-  class p3_6 project;
-  p3_7["tailscale/tailscale · 2026-12-11"]
-  lang3 --> p3_7
-  class p3_7 project;
-  lang4["HCL · 1"]
+  lang4["HTML · 1"]
   class lang4 language;
   hub --> lang4
-  p4_1["AndrewGuenther/fck-nat · 2026-02-03"]
+  p4_1["chasedputnam/go-kiro-gateway · 2026-12-15"]
   lang4 --> p4_1
   class p4_1 project;
-  lang5["HTML · 1"]
+  lang5["JavaScript · 1"]
   class lang5 language;
   hub --> lang5
-  p5_1["chasedputnam/go-kiro-gateway · 2026-09-07"]
+  p5_1["tryretool/agent-plugins · 2026-11-03"]
   lang5 --> p5_1
   class p5_1 project;
-  lang6["JavaScript · 1"]
+  lang6["Lean · 1"]
   class lang6 language;
   hub --> lang6
-  p6_1["tryretool/agent-plugins · 2026-11-03"]
+  p6_1["leanprover/lean4 · 2026-12-17"]
   lang6 --> p6_1
   class p6_1 project;
-  lang7["Lean · 1"]
+  lang7["Python · 6"]
   class lang7 language;
   hub --> lang7
-  p7_1["leanprover/lean4 · 2026-11-16"]
+  p7_1["ankitcharolia/kiro-gateway · 2026-08-25"]
   lang7 --> p7_1
   class p7_1 project;
-  lang8["Python · 6"]
+  p7_2["bmad-code-org/BMAD-METHOD · 2026-12-07"]
+  lang7 --> p7_2
+  class p7_2 project;
+  p7_3["sparfenyuk/mcp-proxy · 2026-12-01"]
+  lang7 --> p7_3
+  class p7_3 project;
+  p7_4["Twingate-Labs/Twingate-CLI · 2026-12-08"]
+  lang7 --> p7_4
+  class p7_4 project;
+  p7_5["gke-labs/kube-agents · 2026-12-20"]
+  lang7 --> p7_5
+  class p7_5 project;
+  p7_6["aws-bench/aws-bench · 2026-12-11"]
+  lang7 --> p7_6
+  class p7_6 project;
+  lang8["Rust · 5"]
   class lang8 language;
   hub --> lang8
-  p8_1["ankitcharolia/kiro-gateway · 2026-08-25"]
+  p8_1["dani-garcia/vaultwarden · 2026-12-20"]
   lang8 --> p8_1
   class p8_1 project;
-  p8_2["bmad-code-org/BMAD-METHOD · 2026-12-07"]
+  p8_2["aws/credential-daemon · 2026-12-14"]
   lang8 --> p8_2
   class p8_2 project;
-  p8_3["sparfenyuk/mcp-proxy · 2026-12-01"]
+  p8_3["nvdriver/nvdriver · 2026-12-17"]
   lang8 --> p8_3
   class p8_3 project;
-  p8_4["Twingate-Labs/Twingate-CLI · 2026-12-08"]
+  p8_4["cjpais/Handy · 2026-12-07"]
   lang8 --> p8_4
   class p8_4 project;
-  p8_5["gke-labs/kube-agents · 2026-12-13"]
+  p8_5["leanprover/elan · 2026-11-30"]
   lang8 --> p8_5
   class p8_5 project;
-  p8_6["aws-bench/aws-bench · 2026-12-11"]
-  lang8 --> p8_6
-  class p8_6 project;
-  lang9["Rust · 5"]
+  lang9["TypeScript · 6"]
   class lang9 language;
   hub --> lang9
-  p9_1["dani-garcia/vaultwarden · 2026-11-01"]
+  p9_1["withastro/astro · 2026-12-15"]
   lang9 --> p9_1
   class p9_1 project;
-  p9_2["aws/credential-daemon · 2026-11-30"]
+  p9_2["freelensapp/freelens-for-claude-extension · 2026-10-29"]
   lang9 --> p9_2
   class p9_2 project;
-  p9_3["nvdriver/nvdriver · 2026-12-01"]
+  p9_3["freelensapp/freelens-gpu-extension · 2026-11-27"]
   lang9 --> p9_3
   class p9_3 project;
-  p9_4["cjpais/Handy · 2026-12-07"]
+  p9_4["openchamber/openchamber · 2026-12-20"]
   lang9 --> p9_4
   class p9_4 project;
-  p9_5["leanprover/elan · 2026-11-30"]
+  p9_5["jmaver-plume/kafkajs-msk-iam-authentication-mechanism · 2026-05-12"]
   lang9 --> p9_5
   class p9_5 project;
-  lang10["TypeScript · 6"]
-  class lang10 language;
-  hub --> lang10
-  p10_1["withastro/astro · 2026-12-11"]
-  lang10 --> p10_1
-  class p10_1 project;
-  p10_2["freelensapp/freelens-for-claude-extension · 2026-10-29"]
-  lang10 --> p10_2
-  class p10_2 project;
-  p10_3["freelensapp/freelens-gpu-extension · 2026-11-27"]
-  lang10 --> p10_3
-  class p10_3 project;
-  p10_4["openchamber/openchamber · 2026-12-11"]
-  lang10 --> p10_4
-  class p10_4 project;
-  p10_5["jmaver-plume/kafkajs-msk-iam-authentication-mechanism · 2026-05-12"]
-  lang10 --> p10_5
-  class p10_5 project;
-  p10_6["freelensapp/freelens-kafka-extension · 2026-10-30"]
-  lang10 --> p10_6
-  class p10_6 project;
+  p9_6["freelensapp/freelens-kafka-extension · 2026-10-30"]
+  lang9 --> p9_6
+  class p9_6 project;
 ```
 <!--END_SECTION:starred-projects-->
